@@ -7,12 +7,12 @@
 ## 💻 Tech Stack
 
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=html,css,php,js,vue,react,laravel,nextjs,tailwind,bootstrap,flutter,dart,&perline=16" alt="My Skills" />
+  <img src="https://skillicons.dev/icons?i=html,css,php,js,vue,react,laravel,nextjs,tailwind,bootstrap,flutter,dart,&perline=12" alt="My Skills" />
 </a>
 
 
 ## 🛠️ Tools
 
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=vscode,androidstudio,mysql,visualstudio,postman,npm,docker,discord,figma,github,git,vercel,nodejs,powershell&perline=14" alt="My Skills" />
+  <img src="https://skillicons.dev/icons?i=vscode,androidstudio,mysql,postman,npm,docker,discord,figma,github,git,nodejs,powershell&perline=12" alt="My Skills" />
 </a>
