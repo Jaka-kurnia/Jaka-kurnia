@@ -7,7 +7,7 @@
 ## 💻 Tech Stack
 
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=html,css,php,js,vue,react,laravel,nextjs,tailwind,bootstrap,ts,go,flutter,dart,dotnet,java&perline=15" alt="My Skills" />
+  <img src="https://skillicons.dev/icons?i=html,css,php,js,vue,react,laravel,nextjs,tailwind,bootstrap,flutter,dart,&perline=16" alt="My Skills" />
 </a>
 
 
